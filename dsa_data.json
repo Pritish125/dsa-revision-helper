@@ -1,0 +1,36 @@
+{
+  "problems": [],
+  "synced_lc": [],
+  "synced_gfg": [],
+  "todo_tasks": [],
+  "settings": {
+    "gemini_api_key": "AIzaSyAY55d5t2MOTNb_SS6tWTxFFAv8TDcH8lg",
+    "daily_goal": 5,
+    "preferred_platform": "Mixed",
+    "leetcode_username": "Pritish125",
+    "gfg_username": "pritish2003",
+    "leetcode_data": {
+      "username": "Pritish125",
+      "ranking": 876023,
+      "totalSolved": 173,
+      "easySolved": 54,
+      "mediumSolved": 101,
+      "hardSolved": 18
+    },
+    "gfg_data": {
+      "username": "pritish2003",
+      "totalSolved": 0,
+      "score": "N/A",
+      "streak": "N/A",
+      "maxStreak": "N/A",
+      "school": 0,
+      "basic": 0,
+      "easy": 0,
+      "medium": 26,
+      "hard": 3,
+      "profileUrl": "https://www.geeksforgeeks.org/user/pritish2003/"
+    },
+    "last_lc_sync": "2026-03-15T22:22:57.973341",
+    "last_gfg_sync": "2026-03-15T22:39:57.898663"
+  }
+}
